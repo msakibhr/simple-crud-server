@@ -11,9 +11,12 @@ app.use(express.json());
 // mahbubjhankar11
 // password = XXXXXXXXXXXX
 
+// majhivai313_db_user
+// XXXXXXXXXXXXXXXX
 
-// const uri = "mongodb://localhost:27017";
-const uri = "mongodb+srv://mahbubjhankar11:XXXXXXXXXXXX@cluster0.vlpdl0j.mongodb.net/?retryWrites=true&w=majority";
+const uri = "mongodb://localhost:27017";
+// const uri = "mongodb+srv://mahbubjhankar11:XXXXXXXXXXXX@cluster0.vlpdl0j.mongodb.net/?retryWrites=true&w=majority";
+// const uri = "mongodb+srv://majhivai313_db_user:XXXXXXXXXXXXXXXX@cluster0.hsiwpm2.mongodb.net/?retryWrites=true&w=majority&appName=Cluster0";
 
 // Create a MongoClient with a MongoClientOptions object to set the Stable API version
 const client = new MongoClient(uri, {
